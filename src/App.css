@@ -1,0 +1,13 @@
+.remove-btn {
+  background-color: #e53935;   /* red */
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.remove-btn:hover {
+  background-color: #c62828;   /* darker red on hover */
+}
